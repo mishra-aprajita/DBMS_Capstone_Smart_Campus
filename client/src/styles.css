@@ -1,0 +1,6 @@
+@import './styles/theme.css';
+
+/* Additional global refinement */
+html {
+  scroll-behavior: smooth;
+}
